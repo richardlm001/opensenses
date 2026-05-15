@@ -130,6 +130,12 @@ Communication with the outside world would happen through familiar channels. **M
 
 The interesting work is not in any single one of these pieces. It is in what they make possible together: agents whose definitions are human-readable text, whose skills accrete over time, and whose conversations with one another follow protocols that already exist.
 
+### Adjacent work
+
+OpenSenses arrives into an active field. The **Agent2Agent protocol (A2A)**, now stewarded by the Linux Foundation, standardizes agent-to-agent discovery and messaging. **MCP** and the **Agent Client Protocol** define how agents reach for tools and plug into the wider AI ecosystem. **Ambient agent** frameworks — LangChain's work among them — explore agents that respond to events rather than prompts. The **digital twin** community is itself moving toward AI-driven, multi-agent twins.
+
+OpenSenses is meant to sit on top of this stack rather than against it. Its specific contribution is one of scope and framing: extending these primitives beyond enterprise systems into the full range of things — personal apps, devices, wearables, legacy appliances, even living entities — under a consumer-first, openly defined convention for what it means to participate.
+
 ### Status
 
 OpenSenses is currently a high-level proposal. The goal is not to control things; the goal is to help things collaborate.
