@@ -1,6 +1,6 @@
 # OpenSenses
 
-> An open protocol for an agentic world — where every thing can perceive, reason, and participate.
+> An open protocol for turning things into autonomous smart twins.
 
 ## Vision
 
